@@ -1,0 +1,11 @@
+[
+  {
+    "name": "fake-offline-detector",
+    "version": "1.0.1",
+    "description": "Marks friends who are active while they show as offline",
+    "platform": "desktop",
+    "format": "js",
+    "url": "fake-offline-detector.js",
+    "sha256": "0cc871e23b546dcc687c7b189abfc6c9ab38ace066db1a11cefdaf230cb65287"
+  }
+]
